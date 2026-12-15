@@ -2,6 +2,7 @@
 
 # Drift and Distance:<br>When Is Score Centering Enough in Async RL?
 
+[![Paper](https://img.shields.io/badge/arXiv-2612.21267-B31B1B?style=for-the-badge)](https://arxiv.org/abs/2612.21267)
 [![Blog](https://img.shields.io/badge/Blog-000000?style=for-the-badge)](https://rl-cookbook.github.io/sc-drift-and-distance/)
 [![License](https://img.shields.io/badge/License-Apache_2.0-4477AA?style=for-the-badge)](LICENSE)
 
@@ -90,12 +91,12 @@ The tests check the loss on the CPU with `cd SkyRL && uv run --isolated --extra 
 ## Citation
 
 ```bibtex
-@misc{liu2026driftdistance,
-  author       = {Liu, Shu and Fang, Qi and Agarwal, Shubham},
-  title        = {Drift and Distance: When Is Score Centering Enough in Async RL?},
-  howpublished = {Blog post},
-  year         = {2026},
-  url          = {https://rl-cookbook.github.io/sc-drift-and-distance/}
+@article{liu2026driftdistance,
+  author  = {Liu, Shu and Fang, Qi and Agarwal, Shubham},
+  title   = {Drift and Distance: When Is Score Centering Enough in Asynchronous RL?},
+  journal = {arXiv preprint arXiv:2612.21267},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.21267}
 }
 ```
 
